@@ -1,5 +1,7 @@
 # zm-tree-org
 
+> **繁中右鍵選單**　這個分支以 [sangtian152/zm-tree-org](https://github.com/sangtian152/zm-tree-org) 為基礎，將[預設選單](src/components/contextmenu/menus.js)改成「複製」、「新增」、「編輯」和「刪除」，保留原本的指令名稱。可對照[選單元件](src/components/contextmenu/index.vue)與[建置範例](lib/demo.html)。下方 npm 指令安裝的是上游套件。
+
 ## 介绍
 一个简易版组织架构图，组件依赖于vue-org-tree， 在此基础上将部分源代码进行优化修改。可鼠标拖动拖拽，以及鼠标滚轮缩放，并且支持拖动节点改变树结构。
 - 架构图支持拖拽和通过鼠标滚轮缩放
